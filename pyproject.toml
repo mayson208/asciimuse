@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "asciimuse"
+version = "0.1.0"
+description = "Describe it, and watch it come alive in letters. Glowing 3D ASCII animation from short Python scripts."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "src/asciimuse/fonts/OFL.txt"]
+keywords = ["ascii", "ascii-art", "animation", "generative-art", "opengl", "claude"]
+dependencies = ["moderngl>=5.12", "glfw>=2.8", "numpy>=2.0", "pillow>=10", "av>=14"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.urls]
+Homepage = "https://github.com/mayson208/asciimuse"
+
+[project.scripts]
+asciimuse = "asciimuse.commands:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/asciimuse"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

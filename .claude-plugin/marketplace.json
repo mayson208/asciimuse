@@ -1,0 +1,8 @@
+{
+  "name": "asciimuse",
+  "description": "Glowing 3D art made of letters, from a description.",
+  "owner": { "name": "mayson208" },
+  "plugins": [
+    { "name": "asciimuse", "source": "./plugin", "description": "Describe what you imagine, and get glowing, moving 3D art made of letters in its own window." }
+  ]
+}

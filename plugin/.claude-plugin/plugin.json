@@ -1,0 +1,10 @@
+{
+  "name": "asciimuse",
+  "displayName": "Asciimuse",
+  "version": "0.1.0",
+  "description": "Describe what you imagine, and get glowing, moving 3D art made of letters in its own window.",
+  "author": { "name": "mayson208" },
+  "repository": "https://github.com/mayson208/asciimuse",
+  "license": "MIT",
+  "keywords": ["ascii", "art", "animation", "3d", "creative-coding"]
+}

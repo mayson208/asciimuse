@@ -1,0 +1,123 @@
+{
+ "bouquet": {
+  "detail": 0.1495,
+  "flow": 0.4448,
+  "shadow": 0.3404,
+  "body": 0.4705,
+  "hot": 0.1887,
+  "shades": 21.0,
+  "focus": 2.9496,
+  "black": 0.5128,
+  "story": 0.5481
+ },
+ "city": {
+  "detail": 0.161,
+  "flow": 0.4715,
+  "shadow": 0.6811,
+  "body": 0.241,
+  "hot": 0.0779,
+  "shades": 13.5,
+  "focus": 2.7937,
+  "black": 0.194,
+  "story": 0.685
+ },
+ "dna": {
+  "detail": 0.1583,
+  "flow": 0.4962,
+  "shadow": 0.4271,
+  "body": 0.3688,
+  "hot": 0.204,
+  "shades": 16.5,
+  "focus": 2.5831,
+  "black": 0.3804,
+  "story": 0.6332
+ },
+ "eye": {
+  "detail": 0.1704,
+  "flow": 0.5283,
+  "shadow": 0.6507,
+  "body": 0.2527,
+  "hot": 0.0716,
+  "shades": 9.0,
+  "focus": 2.6635,
+  "black": 0.0952,
+  "story": 0.8388
+ },
+ "flower": {
+  "detail": 0.1536,
+  "flow": 0.4253,
+  "shadow": 0.4993,
+  "body": 0.3746,
+  "hot": 0.1204,
+  "shades": 15.0,
+  "focus": 3.2263,
+  "black": 0.4155,
+  "story": 0.6526
+ },
+ "car": {
+  "detail": 0.1274,
+  "flow": 0.7594,
+  "shadow": 0.666,
+  "body": 0.2563,
+  "hot": 0.0776,
+  "shades": 11.5,
+  "focus": 3.3224,
+  "black": 0.1236,
+  "story": 0.6859
+ },
+ "haunted": {
+  "detail": 0.1544,
+  "flow": 0.4856,
+  "shadow": 0.5864,
+  "body": 0.3538,
+  "hot": 0.0598,
+  "shades": 10.0,
+  "focus": 2.1924,
+  "black": 0.2218,
+  "story": 0.565
+ },
+ "koi": {
+  "detail": 0.1478,
+  "flow": 0.5469,
+  "shadow": 0.6887,
+  "body": 0.2383,
+  "hot": 0.0766,
+  "shades": 13.5,
+  "focus": 2.4922,
+  "black": 0.1496,
+  "story": 0.5822
+ },
+ "lily": {
+  "detail": 0.2553,
+  "flow": 0.525,
+  "shadow": 0.5377,
+  "body": 0.3321,
+  "hot": 0.0937,
+  "shades": 17.5,
+  "focus": 3.5048,
+  "black": 0.5875,
+  "story": 0.7243
+ },
+ "phoenix": {
+  "detail": 0.1574,
+  "flow": 0.5017,
+  "shadow": 0.4316,
+  "body": 0.4395,
+  "hot": 0.1268,
+  "shades": 13.5,
+  "focus": 2.1217,
+  "black": 0.2593,
+  "story": 0.598
+ },
+ "tree": {
+  "detail": 0.1243,
+  "flow": 0.4272,
+  "shadow": 0.3185,
+  "body": 0.5552,
+  "hot": 0.1071,
+  "shades": 16.0,
+  "focus": 1.9434,
+  "black": 0.2578,
+  "story": 0.5171
+ }
+}

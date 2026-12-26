@@ -1,0 +1,52 @@
+# Does it install and draw on a computer that has never seen it? Linux at every push, all three when asked and for a version.
+name: check
+on:
+  push:
+    branches: [main]
+    paths: ["src/**", "tests/**", "pyproject.toml", ".github/workflows/check.yml"]
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ (github.event_name == 'push' && github.ref_type == 'branch') && fromJSON('["ubuntu-latest"]') || fromJSON('["ubuntu-latest", "macos-latest", "windows-latest"]') }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - name: A graphics card in software
+        if: runner.os == 'Linux'
+        run: sudo apt-get update -q && sudo apt-get install -yq libegl1 libgl1-mesa-dri libgl1 xvfb
+      - name: Style
+        run: uv run --only-dev ruff check .
+      - name: Build it and install it, as somebody else would
+        shell: bash
+        run: |
+          uv build --wheel
+          uv tool install dist/*.whl
+          asciimuse new first.py
+      - name: Draw with it
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          asciimuse check examples/cube.py
+          asciimuse export first.py --seconds 0.2 --size 360x640 --letters 20 --out first.mp4
+      - name: Without a graphics card it says so in plain words
+        if: runner.os == 'Windows'
+        shell: bash
+        run: set +o pipefail; asciimuse check examples/cube.py 2>&1 | tee said.txt; grep -E "graphics driver|OK" said.txt
+      - name: Tests that need no window
+        if: runner.os == 'Linux'
+        run: |
+          uv sync
+          xvfb-run -a uv run pytest -q tests/test_code.py tests/test_stage.py tests/test_craft.py tests/test_touch.py
